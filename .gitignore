@@ -1,0 +1,14 @@
+# Node
+node_modules/
+frontend/node_modules/
+electron/node_modules/
+
+# Python
+__pycache__/
+backend/__pycache__/
+*.pyc
+venv/
+env/
+
+# Environment variables / Secrets
+.env
